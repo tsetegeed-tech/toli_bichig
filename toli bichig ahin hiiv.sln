@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37806.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "toli bichig ahin hiiv", "toli bichig ahin hiiv\toli bichig ahin hiiv.csproj", "{AC8BDDAF-1E20-4D6B-BA6A-6E0ADD1C8641}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "ToliSetup", "ToliSetup\ToliSetup.vdproj", "{AA3B2969-F31B-3925-2EDB-E4E5E8972C88}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC8BDDAF-1E20-4D6B-BA6A-6E0ADD1C8641}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC8BDDAF-1E20-4D6B-BA6A-6E0ADD1C8641}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC8BDDAF-1E20-4D6B-BA6A-6E0ADD1C8641}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC8BDDAF-1E20-4D6B-BA6A-6E0ADD1C8641}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA3B2969-F31B-3925-2EDB-E4E5E8972C88}.Debug|Any CPU.ActiveCfg = Debug
+		{AA3B2969-F31B-3925-2EDB-E4E5E8972C88}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A7F10F75-DFF5-4B43-A649-9BA6A618C723}
+	EndGlobalSection
+EndGlobal

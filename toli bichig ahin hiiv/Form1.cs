@@ -159,6 +159,23 @@ namespace toli_bichig_ahin_hiiv
 
             Button btnSave =
                 AddButton("Санах", 400, 305, 82);
+            Button btnAbout =
+    AddButton("Тайлбар", 490, 305, 100);
+
+            btnAbout.BackColor = Color.LightSkyBlue;
+
+            btnAbout.Click += (s, e) =>
+            {
+                MessageBox.Show(
+                    "Гурван хэлний толь бичиг\n\n" +
+                    "Эзэмшигч: Goo maral\n\n" +
+                    "Англи - Монгол - Орос\n" +
+                    "Өгөгдлийн сан: SQLite\n" +
+                    "Хувилбар: 1.0",
+                    "Программын тухай",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+            };
 
             // Товчлуурын үйлдлүүд
             btnAdd.Click += (s, e) => SafeAction(AddWord);
@@ -475,8 +492,6 @@ namespace toli_bichig_ahin_hiiv
 
                 new SqliteParameter("@id", id));
 
-            LoadWords();
-            LoadSavedWords();
             ClearText();
 
             MessageBox.Show("Үг амжилттай устгагдлаа.");
